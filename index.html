@@ -3,99 +3,128 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <title>Persona Non Grata</title>
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
+  <title>СП — ОЦЕНКА ЛИЧНОСТЕЙ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="page">
-    <!-- HERO centered, strictly text only -->
-    <section class="hero section" id="hero" aria-label="Главный блок">
-      <div class="hero-center">
-        <h1 class="hero-title">PERSONA NON GRATA</h1>
-        <p class="hero-sub">Анонимные разборы. Слухи. Факапы. Скандалы.</p>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
 
-        <div class="hero-cta">
-          <!-- Top CTA kept but styled same as cards buttons -->
-          <a class="btn card-btn" href="https://t.me/+2bGTIOXLISQ2ZDc9" target="_blank" rel="noopener">Вступить</a>
-          <a class="link-how" href="#resources">Наши ресурсы →</a>
+  <div class="app">
+
+    <header class="hero">
+      <div class="logo-wrap">
+        <div class="logo" id="logo">
+          <span class="logo-text">СП</span>
         </div>
-
-
+        <div class="logo-ring-outer" aria-hidden="true"></div>
       </div>
-    </section>
 
-    <!-- INFO / HOW IT WORKS (concise, centered) -->
-    <section class="section cards-section" id="how">
-      <h2 class="section-title">Как это работает</h2>
-      <div class="cards">
-        <article class="card" data-anim>
-          <h3>Пишешь анонимно</h3>
-          <p class="muted">Отправляешь факты или наводки через бот — без имени и следов.</p>
-        </article>
+      <p class="title" id="title">СП — ОЦЕНКА<br>ЛИЧНОСТЕЙ</p>
+      <div class="gold-line" id="goldline"></div>
+      <p class="tagline" id="tagline">Здесь говорят то, о чём город молчит</p>
+    </header>
 
-        <article class="card" data-anim>
-          <h3>Редакция проверяет</h3>
-          <p class="muted">Команда модерации структурирует и готовит материал для публикации.</p>
-        </article>
+    <div class="nav-label" id="navlabel">— НАВИГАЦИЯ —</div>
 
-        <article class="card" data-anim>
-          <h3>Публикация в канале</h3>
-          <p class="muted">Подписчики получают полные разборы и детали.</p>
-        </article>
-      </div>
-    </section>
+    <nav class="cards" aria-label="Навигация">
 
-    <!-- RESOURCES: four distinct dark cards, center-aligned -->
-    <section class="section resources" id="resources">
-      <h2 class="section-title">Наши ресурсы</h2>
-      <div class="cards-grid">
-        <div class="resource-card" data-anim>
-          <div class="rc-body">
-            <h4 class="rc-title">Основной канал</h4>
-            <p class="rc-desc">Полные разборы, инсайды, истории</p>
-          </div>
-          <a class="btn card-btn" href="https://t.me/+2bGTIOXLISQ2ZDc9" target="_blank" rel="noopener">Вступить</a>
+      <a class="card" id="c1" href="https://t.me/+2bGTIOXLISQ2ZDc9" target="_blank" rel="noopener noreferrer">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#B8962E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="1.6"/>
+            <path d="M7.5 4.5a10 10 0 0 0 0 15"/>
+            <path d="M4 8a8 8 0 0 0 0 8"/>
+            <path d="M16.5 4.5a10 10 0 0 1 0 15"/>
+            <path d="M20 8a8 8 0 0 1 0 8"/>
+          </svg>
         </div>
-
-        <div class="resource-card" data-anim>
-          <div class="rc-body">
-            <h4 class="rc-title">Тизеры и анонсы</h4>
-            <p class="rc-desc">Намёки, кто следующий на разбор</p>
-          </div>
-          <a class="btn card-btn" href="https://t.me/+2YQ6cfod7jhjODhl" target="_blank" rel="noopener">Подписаться</a>
+        <div class="card-content">
+          <div class="card-title">КАНАЛ</div>
+          <div class="card-desc">Слухи, инсайды, разоблачения</div>
         </div>
+        <div class="card-arrow">→</div>
+      </a>
 
-        <div class="resource-card" data-anim>
-          <div class="rc-body">
-            <h4 class="rc-title">Бот предложки</h4>
-            <p class="rc-desc">Присылай анонимно материал</p>
-          </div>
-          <a class="btn card-btn" href="https://t.me/pngsp_bot" target="_blank" rel="noopener">Написать</a>
+      <a class="card" id="c2" href="https://t.me/pngsp_bot" target="_blank" rel="noopener noreferrer">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#B8962E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
         </div>
-
-        <div class="resource-card" data-anim>
-          <div class="rc-body">
-            <h4 class="rc-title">Чат</h4>
-            <p class="rc-desc">Обсуждения и реакции</p>
-          </div>
-          <a class="btn card-btn" href="https://t.me/+inuEx7pBrxdhNDFl" target="_blank" rel="noopener">Войти</a>
+        <div class="card-content">
+          <div class="card-title">ПРЕДЛОЖКА</div>
+          <div class="card-desc">Отправить анонимный слух</div>
         </div>
-      </div>
-    </section>
+        <div class="card-arrow">→</div>
+      </a>
 
-    <!-- DISCLAIMER -->
-    <footer class="section disclaimer" id="disclaimer">
-      <hr class="disclaimer-hr" aria-hidden="true">
-      <p class="disclaimer-text">
-        Вся информация — от анонимных источников. Не фактчек, не доказательства. Читай на свой страх и риск. 18+. Мы не несём ответственности за контент.
-      </p>
+      <a class="card" id="c3" href="https://t.me/inoagentic" target="_blank" rel="noopener noreferrer">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#B8962E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="3 6 5 6 21 6"/>
+            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+            <path d="M10 11v6"/><path d="M14 11v6"/>
+            <path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>
+          </svg>
+        </div>
+        <div class="card-content">
+          <div class="card-title">УДАЛИТЬ ПОСТ</div>
+          <div class="card-desc">Запрос на удаление упоминания</div>
+        </div>
+        <div class="card-arrow">→</div>
+      </a>
+
+      <a class="card" id="c4" href="https://t.me/priceocenka" target="_blank" rel="noopener noreferrer">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#B8962E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="8" y1="6" x2="21" y2="6"/>
+            <line x1="8" y1="12" x2="21" y2="12"/>
+            <line x1="8" y1="18" x2="21" y2="18"/>
+            <circle cx="3.5" cy="6" r="1.5"/>
+            <circle cx="3.5" cy="12" r="1.5"/>
+            <circle cx="3.5" cy="18" r="1.5"/>
+          </svg>
+        </div>
+        <div class="card-content">
+          <div class="card-title">ПРАЙС</div>
+          <div class="card-desc">Стоимость размещения и услуг</div>
+        </div>
+        <div class="card-arrow">→</div>
+      </a>
+
+      <a class="card" id="c5" href="https://t.me/png_adapter" target="_blank" rel="noopener noreferrer">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#B8962E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 7V3"/><path d="M10 7V3"/>
+            <rect x="7" y="7" width="10" height="5" rx="1"/>
+            <path d="M12 12v4"/><circle cx="12" cy="18" r="2"/>
+          </svg>
+        </div>
+        <div class="card-content">
+          <div class="card-title">АДАПТЕР</div>
+          <div class="card-desc">Технический помощник канала</div>
+        </div>
+        <div class="card-arrow">→</div>
+      </a>
+
+    </nav>
+
+    <div class="decor" aria-hidden="true">
+      <div class="decor-line"></div>
+      <div class="decor-star">✦</div>
+      <div class="decor-line r"></div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-motto" id="footer">Знай правду.</div>
+      <div class="footer-sub">Анонимно. Честно. Без купюр.</div>
     </footer>
-  </main>
 
-  <script src="app.js" type="module"></script>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
